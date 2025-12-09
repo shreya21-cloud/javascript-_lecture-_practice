@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            justify-content: center;
+            flex-direction: column;
+            display: flex;
+            align-items: center;
+            height: 100vh;
+            gap: 30px;
+
+        }
+.small-box{
+width: 200px;
+height: 200vh;
+background-color: teal;
+        }
+        .big-box{
+width: 400px;
+height: 400vh;
+background-color: wheat;
+        }
+    </style>
+</head>
+<body>
+    <div class="small-box" id="box"></div>
+    <button id="btn"></button>
+    <script>
+        const body =document.querySelector("body");
+        const box =document.querySelector("#box");
+        const btn =document.querySelector("#btn");
+
+        btn.textContent="click me";
+
+        btn.addEventListener("click",function (){
+       box.classList.remove("small-box");
+       box.classList.add("big-box");
+        });
+
+    </script>
+</body>
+</html>
